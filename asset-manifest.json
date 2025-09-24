@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Vamshi-krishna-r-04/Vamshi_portfolio/static/css/main.5c43bac3.css",
+    "main.js": "/Vamshi-krishna-r-04/Vamshi_portfolio/static/js/main.e6e7d862.js",
+    "index.html": "/Vamshi-krishna-r-04/Vamshi_portfolio/index.html",
+    "main.5c43bac3.css.map": "/Vamshi-krishna-r-04/Vamshi_portfolio/static/css/main.5c43bac3.css.map",
+    "main.e6e7d862.js.map": "/Vamshi-krishna-r-04/Vamshi_portfolio/static/js/main.e6e7d862.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c43bac3.css",
+    "static/js/main.e6e7d862.js"
+  ]
+}
