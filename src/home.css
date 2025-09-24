@@ -1,0 +1,369 @@
+.home {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;500;700&display=swap");
+
+.vamshilogo {
+  position: relative;
+  top: 0;
+  left: 0;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.5rem;
+  color: #f5f5f5;
+  font-weight: 700;
+  text-shadow: 0 0 25px rgba(221, 224, 120, 0.8);
+  letter-spacing: 2px;
+  z-index: 2;
+}
+
+/* .vamshilogo:hover {
+  color: #fffacd; 
+  text-shadow: 
+    0 0 10px rgba(255, 255, 200, 0.8),
+    0 0 20px rgba(255, 255, 180, 0.7),
+    0 0 40px rgba(221, 224, 120, 0.9); 
+
+} */
+
+
+
+
+
+
+.nav {
+  opacity: 1;
+  display: flex;
+  gap: 2rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+  color: #f5f5f5;
+  font-size: 1.2rem;
+  position: absolute;
+  z-index: 3;
+  top: 10px;
+  right: 200px;
+
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+
+  z-index: 1000;
+}
+
+
+.nav {
+  display: flex;
+  gap: 2rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #f5f5f5;
+  font-size: 1.1rem;
+  z-index: 1000;
+}
+
+/* Link hover effect */
+.nav p {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav p::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #fffacd;
+  transition: width 0.3s ease;
+}
+
+.nav p:hover::after {
+  width: 100%;
+  /* underline animation */
+}
+
+.nav p:hover {
+  color: #fffacd;
+}
+
+/*  */
+
+
+
+.homecontentone {
+  position: relative;
+  top: 0;
+  left: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  color: #f5f5f5;
+  margin-left: -150px;
+  letter-spacing: 3px;
+  z-index: 2;
+
+  h1 {
+    font-size: 2.3rem;
+  }
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-family: 'DMSerif';
+  font-family: 'Roboto';
+  font-family: 'poppins';
+  src: url(../public/fonts/Montserrat/Montserrat-VariableFont_wght.ttf) format('truetype');
+  src: url(../public/fonts/DM_Serif_Text/DMSerifText-Regular.ttf) format('truetype');
+  src: url(../public/fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf) format('truetype');
+  src: url(../public/fonts/Poppins/Poppins-Bold.ttf) format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.port {
+  font-family: 'DMSerif', sans-serif;
+  color: burlywood;
+  margin-top: -15px;
+  letter-spacing: 4.5px;
+
+
+}
+
+.portfolio {
+  margin-left: -0px;
+  margin-top: -25px;
+}
+
+
+.portcontent {
+  p {
+    color: whitesmoke;
+    opacity: 1;
+    gap: 2rem;
+    font-family: 'Roboto', sans-serif;
+    color: #f5f5f5;
+    font-size: 1.2rem;
+    position: absolute;
+    z-index: 3;
+    margin-left: -350px;
+    margin-top: -10px;
+    line-height: 30px;
+    text-align: left;
+    margin-right: 100px;
+  }
+
+  .quote {
+    color: rgb(228, 9, 9);
+    opacity: 1;
+    gap: 2rem;
+    font-family: 'Roboto', sans-serif;
+    color: #ffae00;
+    font-weight: bold;
+    font-size: 1.5rem;
+    position: absolute;
+    z-index: 3;
+    margin-left: -350px;
+    margin-top: 130px;
+  }
+}
+
+.home {
+  margin-top: -200px;
+  margin-left: 50px;
+}
+
+/* @keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.home {
+  animation: fadeUp 1s ease-in-out forwards;
+} */
+.home {
+  transform: translateX(-20px);
+  animation: fadeSlideLetter 0.5s forwards;
+
+
+}
+
+@keyframes fadeSlideLetter {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* .resume{
+  margin-top: 20px;
+} */
+.resumebutton {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fffacd;
+  border: 2px solid #ffcc70;
+  border-radius: 30px;
+  text-decoration: none;
+  background: transparent;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  margin-left: 100px;
+  margin-right: 200px;
+  margin-top: -100px;
+  top: -30px;
+  margin-left: -100px;
+}
+
+.resumebutton::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 204, 112, 0.4) 10%, transparent 70%);
+  animation: glow 3s linear infinite;
+  z-index: 0;
+  ;
+
+}
+
+@keyframes glow {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+
+.resumebutton:hover {
+  color: black;
+  background: #ffcc70;
+  box-shadow: 0 0 20px #ffcc70, 0 0 40px #ffcc70;
+}
+
+
+.resumebutton span {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/* ========= MOBILE VIEW ========= */
+@media (max-width: 470px) {
+
+  body {
+    background-position: center;
+    background-size: cover;
+    overflow-x: hidden;
+
+  }
+
+  .navbar {
+    padding: 0 15px;
+    height: 60px;
+    position: fixed;
+    margin-left: 230px;
+  }
+
+  .nav {
+
+    font-size: 0.6rem;
+    margin-top: 50px;
+    justify-items: center;
+    left: 30px;
+
+  }
+
+  .vamshilogo {
+    font-size: 1rem;
+    margin-left: 30px;
+    position: fixed;
+    top: 20px;
+    left: 80px;
+
+  }
+
+  .home {
+    margin-top: -500px;
+    margin-left: 0px;
+    padding: 80px 20px;
+
+  }
+
+  .homecontentone {
+    font-size: 0.7rem;
+    margin: 0 auto;
+    letter-spacing: 0.5px;
+    text-align: center;
+    margin-left: 0px;
+    margin-top: -80px;
+
+  }
+
+  .port {
+    font-size: 1.2rem;
+    margin-top: 35px;
+    letter-spacing: 2px;
+    text-align: center;
+  }
+
+  .portcontent p {
+    font-size: 1rem;
+    margin: 20px 10px;
+    line-height: 26px;
+    text-align: center;
+    margin-left: -205px;
+
+
+    margin-top: 10px;
+  }
+
+  .portcontent .quote {
+    font-size: 1.2rem;
+    margin: 20px auto;
+    text-align: center;
+    margin-top: 150px;
+    margin-left: -150px;
+  }
+
+  .resumebutton {
+    margin: 30px auto 0 auto;
+    display: block;
+    font-size: 16px;
+    padding: 10px 10px;
+    margin-top: -280px;
+    margin-left: 10px;
+  }
+}

@@ -1,0 +1,338 @@
+import React from "react";
+import "./contact.css";
+
+function Contact() {
+  return (
+    <section id="contact" className="contact-wrapper">
+      <div className="contact-container">
+        {/* Left Side */}
+        <div className="contact-info">
+          <h2>Let’s Work Together 🤝</h2>
+          <p>
+            I’m always open to discussing new projects, creative ideas, or
+            opportunities to be part of your vision.
+          </p>
+
+          <div className="info-item">
+            <span>📧</span>
+            <p>vamshi.krishna@example.com</p>
+          </div>
+          <div className="info-item">
+            <span>📱</span>
+            <p>+91 98765 43210</p>
+          </div>
+          <div className="info-item">
+            <span>📍</span>
+            <p>Hyderabad, India</p>
+          </div>
+
+          <div className="social-links">
+            <a href="https://github.com/" target="_blank" rel="noreferrer">🐙 GitHub</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noreferrer">💼 LinkedIn</a>
+            <a href="https://twitter.com/" target="_blank" rel="noreferrer">🐦 Twitter</a>
+          </div>
+        </div>
+
+        {/* Right Side */}
+        <div className="contact-form">
+          <h3>Send Me a Message</h3>
+          <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message 🚀</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Contact;
+
+
+
+/* Background wrapper */
+.contact-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 60px 20px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+/* Left Side - Contact Info */
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #facc15;
+}
+
+.contact-info p {
+  margin-bottom: 25px;
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #e5e7eb;
+}
+
+.info-item span {
+  margin-right: 12px;
+  font-size: 1.3rem;
+}
+
+/* Social Links */
+.social-links {
+  margin-top: 25px;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #facc15;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #facc15;
+  color: black;
+}
+
+/* Right Side - Form */
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  padding: 40px;
+}
+
+.contact-form h3 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #fbbf24;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 20px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid #facc15;
+}
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #facc15;
+  color: black;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #fbbf24;
+}
+
+
+
+
+
+
+<section id="contact" className="contact-section">
+      <div className="contact-left">
+        <h2>Let’s Connect</h2>
+        <p>
+          I’m open to collaboration, freelance projects, and full-time
+          opportunities. Feel free to drop a message 🚀
+        </p>
+
+        <div className="socials">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:vamshi.krishna@example.com">Email</a>
+        </div>
+      </div>
+
+      <div className="contact-right">
+        <div className="form-card">
+          <h3>Send a Message</h3>
+          <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send ✉️</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  );
+}
+
+export default Contact;
+
+
+
+/* Section Layout */
+.contact-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 50px;
+  background: radial-gradient(circle at top left, #1a1a2e, #0f2027, #000000);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  gap: 50px;
+}
+
+/* Left Side */
+.contact-left {
+  flex: 1;
+  padding: 20px;
+}
+
+.contact-left h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #facc15;
+}
+
+.contact-left p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #d1d5db;
+}
+
+.socials a {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #facc15;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: #facc15;
+  color: #000;
+}
+
+/* Right Side */
+.contact-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 450px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.form-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #fbbf24;
+}
+
+/* Inputs */
+.form-card input,
+.form-card textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid #facc15;
+  box-shadow: 0 0 8px #facc15;
+}
+
+/* Button */
+.form-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #facc15, #fbbf24);
+  color: black;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-card button:hover {
+  transform: scale(1.05);
+}
