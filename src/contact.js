@@ -62,56 +62,56 @@ function Contact() {
           }}>CONTACT</p>
         </div>
       </div>
-    <section id="contact" className="contact-section">
-      <div className="contact-left">
-        <h2>Let’s Connect</h2>
-        <p>I’m open to collaboration, freelance projects, and full-time opportunities. Feel free to drop a message 🚀</p>
-<div className="socials">
-  <a
-    href="https://github.com/Vamshi-krishna-r-04"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    GitHub
-  </a>
-  <a
-    href="https://www.linkedin.com/in/vamshi-krishna-r-143102298/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    LinkedIn
-  </a>
-  <a
-    href="https://www.instagram.com/vamshi_krishna.r/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Instagram
-  </a>
-</div>
+      <section id="contact" className="contact-section">
+        <div className="contact-left">
+          <h2>Let’s Connect</h2>
+          <p>I’m open to collaboration, freelance projects, and full-time opportunities. Feel free to drop a message 🚀</p>
+          <div className="socials">
+            <a
+              href="https://github.com/Vamshi-krishna-r-04"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/vamshi-krishna-r-143102298/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://www.instagram.com/vamshi_krishna.r/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram
+            </a>
+          </div>
 
 
-      </div>
-
-      <div className="contact-right">
-        <div className="form-card">
-          <h3>Send a Message</h3>
-         <form ref={form} onSubmit={sendEmail}>
-          <div className="form">
-  <input type="text" name="from_name" placeholder="Your Name" required />
-  <input type="email" name="reply_to" placeholder="Your Email" required />
-  <textarea name="message" placeholder="Your Message" rows="5" required></textarea></div>
-  <button type="submit">Send ✉️</button>
-</form>
-
-          <p className="status-message">{status}</p>
         </div>
-      </div>
 
-      <div className="contact-footer">
-        <p>© {new Date().getFullYear()} Vamshi Krishna R. All rights reserved.</p>
-      </div>
-    </section>
+        <div className="contact-right">
+          <div className="form-card">
+            <h3>Send a Message</h3>
+            <form ref={form} onSubmit={sendEmail}>
+              <div className="form">
+                <input type="text" name="from_name" placeholder="Your Name" required />
+                <input type="email" name="reply_to" placeholder="Your Email" required />
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea></div>
+              <button type="submit">Send ✉️</button>
+            </form>
+
+            <p className="status-message">{status}</p>
+          </div>
+        </div>
+
+        <div className="contact-footer">
+          <p>© {new Date().getFullYear()} Vamshi Krishna R. All rights reserved.</p>
+        </div>
+      </section>
     </div>
   );
 }

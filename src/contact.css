@@ -222,33 +222,55 @@
 @media (max-width: 480px) {
   .contact-left h2 {
     font-size: 1.8rem;
+    margin-left: auto;
   }
 
   .contact-left p {
     font-size: 0.95rem;
+    margin-left: auto;
   }
 
   .socials a {
     padding: 8px 14px;
     font-size: 0.85rem;
+    margin-left: auto;
   }
 
-  .form-card {
-    padding: 20px;
-  }
+
+
 
   .form-card h3 {
     font-size: 1.3rem;
   }
 
-  .form-card input,
-  .form-card textarea {
-    font-size: 0.9rem;
-    padding: 12px;
-  }
+  .form-card {
+  padding: 20px;
+  text-align: center;
+  max-width: 500px;   /* keeps form neat */
+  margin:  auto;     /* centers form */
+}
+
+.form-card input,
+.form-card textarea,
+.form-card button {
+  font-size: 0.9rem;
+  padding: 12px;
+  margin: 10px 0;         /* spacing between fields */
+  width: 100%;            /* take full width of parent */
+  display: block;
+  box-sizing: border-box; /* prevents overflow */
+  border-radius: 8px;
+  margin-left: 14px;
+}
+
 
   .form-card button {
     font-size: 0.9rem;
     padding: 10px;
+    margin-left: auto;
+  }
+
+  .contact-footer{
+    margin-top: auto;
   }
 }

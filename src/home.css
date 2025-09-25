@@ -303,12 +303,13 @@
     margin-top: 50px;
     justify-items: center;
     left: 30px;
+    margin-left: 10px;
 
   }
 
   .vamshilogo {
     font-size: 1rem;
-    margin-left: 30px;
+    margin-left: 45px;
     position: fixed;
     top: 20px;
     left: 80px;
@@ -316,14 +317,14 @@
   }
 
   .home {
-    margin-top: -500px;
-    margin-left: 0px;
+    margin-top: -350px;
+    margin-left: -30px;
     padding: 80px 20px;
 
   }
 
   .homecontentone {
-    font-size: 0.7rem;
+    font-size: 0.5rem;
     margin: 0 auto;
     letter-spacing: 0.5px;
     text-align: center;
@@ -333,7 +334,7 @@
   }
 
   .port {
-    font-size: 1.2rem;
+    font-size: 0.2rem;
     margin-top: 35px;
     letter-spacing: 2px;
     text-align: center;
@@ -344,7 +345,8 @@
     margin: 20px 10px;
     line-height: 26px;
     text-align: center;
-    margin-left: -205px;
+    margin-left: -185px;
+    margin-right: 40px;
 
 
     margin-top: 10px;
@@ -359,11 +361,13 @@
   }
 
   .resumebutton {
-    margin: 30px auto 0 auto;
     display: block;
     font-size: 16px;
     padding: 10px 10px;
-    margin-top: -280px;
-    margin-left: 10px;
+    margin-top: -180px;
+
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
   }
 }
